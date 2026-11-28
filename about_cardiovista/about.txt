@@ -1,0 +1,2 @@
+This is a web app made for people to know their Heart diseases and also act as their advisor and make the life of patients and the communication between doctor and patients more convenient,
+It tells the user about the future threats which are predicted on the basis of user's medical history and current habits.
